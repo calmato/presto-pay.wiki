@@ -15,9 +15,9 @@ Welcome to the presto-pay wiki!
 32文字未満  
 * Email  
 1. Emailの形式であること  
-2. 32文字未満  
+2. 256文字未満  
 * password  
 1. 8以上16未満  
-2. 半角英数字の組み合わせ  
+2. 半角英数字記号の組み合わせ  
 * password 確認用  
 passwordと同じかどうか  
