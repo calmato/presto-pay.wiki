@@ -27,3 +27,4 @@ passwordと同じかどうか
 2. 支払う金額と受け取る金額が一致しているユーザー2人がいれば、その2人の間で精算する
 3. 最も受け取るべき金額が多い人と最も支払う金額が多い人で精算させる
 4. 全員が0になるまで手順2と3を繰り返す  
+参考：http://www.pinchofintelligence.com/calculating-how-to-split-your-bills/
